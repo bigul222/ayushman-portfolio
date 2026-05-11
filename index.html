@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayushman Mohapatra | AI Engineer & ML Developer</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Ayushman Mohapatra - AI Engineer & ML Developer specializing in Machine Learning, Deep Learning, and Full Stack Development. Portfolio showcasing AI projects, research work, and technical skills.">
+    <meta name="keywords" content="AI Engineer, Machine Learning, Deep Learning, Python Developer, Full Stack, Portfolio, Cyberpunk, AI Projects">
+    <meta name="author" content="Ayushman Mohapatra">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Ayushman Mohapatra | AI Engineer & ML Developer">
+    <meta property="og:description" content="Futuristic AI Engineer Portfolio - Machine Learning, Deep Learning, and Full Stack Development">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ayushman-portfolio.com">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    
+    <!-- Chart.js for Radar Chart -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    
+    <!-- AOS for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Futuristic Preloader -->
+    <div id="preloader">
+        <div class="terminal-container">
+            <div class="terminal-header">
+                <span class="terminal-dot red"></span>
+                <span class="terminal-dot yellow"></span>
+                <span class="terminal-dot green"></span>
+            </div>
+            <div class="terminal-content">
+                <div class="terminal-line">> Initializing AI Portfolio...</div>
+                <div class="terminal-line">> Loading Neural Interface...</div>
+                <div class="terminal-line">> Booting Cyberpunk Engine...</div>
+                <div class="terminal-line">> Welcome, Visitor.</div>
+                <div class="terminal-line">> System Ready.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div id="cursor"></div>
+    <div id="cursor-follower"></div>
+
+    <!-- Main Content -->
+    <div id="main-content">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <span class="neon-text">AM</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#hero" class="nav-link" data-sound="ui-click">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link" data-sound="ui-click">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link" data-sound="ui-click">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#research" class="nav-link" data-sound="ui-click">Research</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link" data-sound="ui-click">Contact</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+            <div class="scroll-progress"></div>
+        </nav>
+
+        <!-- Floating Buttons -->
+        <div class="floating-buttons">
+            <button id="theme-toggle" class="floating-btn theme-btn" title="Toggle Theme">
+                <i class="fas fa-palette"></i>
+            </button>
+            <button id="music-toggle" class="floating-btn music-btn" title="Toggle Music">
+                <i class="fas fa-music"></i>
+            </button>
+            <button id="play-pause-btn" class="floating-btn play-pause-btn" title="Play/Pause Music">
+                <i class="fas fa-play"></i>
+            </button>
+        </div>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <canvas id="particles"></canvas>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="neon-title" id="typing-text"></h1>
+                    <p class="hero-subtitle">AI Engineer in Progress</p>
+                    <div class="hero-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Bhubaneswar, Odisha, India</span>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <button class="btn btn-primary" onclick="scrollToSection('projects')">
+                        <i class="fas fa-code"></i> View Projects
+                    </button>
+                    <button class="btn btn-secondary" onclick="downloadResume()">
+                        <i class="fas fa-download"></i> Download Resume
+                    </button>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span class="scroll-text">Scroll Down</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-content" data-aos="fade-right">
+                        <h3>AI & Machine Learning Enthusiast</h3>
+                        <p>
+                            I am a passionate CSE-AIML student at GIET University, Gunupur, specializing in 
+                            Artificial Intelligence and Machine Learning. My journey in tech began with a 
+                            curiosity about how machines can learn and adapt, leading me to explore various 
+                            domains from Deep Learning to Full Stack Development.
+                        </p>
+                        <p>
+                            Beyond coding, I'm an avid mobile photographer capturing the cyberpunk beauty 
+                            of urban landscapes through my Vivo X200FE. I believe in the fusion of art and 
+                            technology to create meaningful solutions.
+                        </p>
+                    </div>
+                    <div class="about-skills" data-aos="fade-left">
+                        <div class="skills-container">
+                            <canvas id="skills-radar" width="400" height="400"></canvas>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Education Timeline -->
+                <div class="education" data-aos="fade-up">
+                    <h3>Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>B.Tech – CSE-AIML</h4>
+                                <p>GIET University, Gunupur, Odisha</p>
+                                <span class="timeline-year">2023 - Present</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>10th & 12th</h4>
+                                <p>Kendriya Vidyalaya</p>
+                                <span class="timeline-year">2021 - 2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research Section -->
+        <section id="research" class="section research">
+            <div class="container">
+                <h2 class="section-title">Research & Data Work</h2>
+                <div class="research-grid">
+                    <div class="research-card" data-aos="zoom-in">
+                        <div class="research-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>ML Study Planner & Efficiency Tracker</h3>
+                        <p>
+                            Developed a comprehensive system to optimize student productivity using 
+                            machine learning algorithms. Collected real student data from university 
+                            participants and created a supervised learning model to predict optimal 
+                            study schedules and efficiency patterns.
+                        </p>
+                        <div class="research-stats">
+                            <div class="stat">
+                                <span class="stat-label">Dataset Size</span>
+                                <span class="stat-value">500+ Students</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Accuracy</span>
+                                <span class="stat-value">85%+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects">
+
+<div class="container">
+
+<h2 class="section-title">My Projects</h2>
+
+<div class="projects-grid">
+
+
+<!-- AIIA NextGen EMR -->
+<div class="project-card">
+    <img src="assets/images/fhir.png" class="project-image">
+    <div class="project-header">
+        <h3>AIIA NextGen EMR</h3>
+        <p class="project-tech">Python • HTML • JS • FHIR • ABDM</p>
+    </div>
+    <div class="project-content">
+        <p>Advanced EMR platform for the Ministry of Ayush, integrating NAMASTE & ICD-11 terminologies with FHIR R4 compliance.</p>
+    </div>
+    <div class="project-features">
+        <span class="feature">FHIR R4</span>
+        <span class="feature">ABDM Integration</span>
+        <span class="feature">NextGen EMR</span>
+    </div>
+    <div class="project-actions">
+        <a href="https://github.com/bigul222/aiia-fhir-project" target="_blank" class="btn btn-secondary">Code</a>
+        <a href="https://github.com/bigul222/aiia-fhir-project" target="_blank" class="btn btn-primary">Demo</a>
+    </div>
+</div>
+
+<!-- FloatChat India -->
+<div class="project-card">
+    <img src="assets/images/floatchat.png" class="project-image">
+    <div class="project-header">
+        <h3>FloatChat India</h3>
+        <p class="project-tech">Python • AI • Data Visualization • NetCDF</p>
+    </div>
+    <div class="project-content">
+        <p>AI-driven conversational dashboard for exploring and visualizing ARGO oceanographic data from the Indian Ocean.</p>
+    </div>
+    <div class="project-features">
+        <span class="feature">Ocean Data</span>
+        <span class="feature">AI Chat</span>
+        <span class="feature">Data Viz</span>
+    </div>
+    <div class="project-actions">
+        <a href="https://github.com/bigul222/FloatChat-India" target="_blank" class="btn btn-secondary">Code</a>
+        <a href="https://github.com/bigul222/FloatChat-India" target="_blank" class="btn btn-primary">Demo</a>
+    </div>
+</div>
+
+<!-- EmoTune AI -->
+<div class="project-card">
+
+<img src="assets/images/emotune.png" class="project-image">
+
+<div class="project-header">
+<h3>EmoTune AI</h3>
+<p class="project-tech">Python • CNN • Deep Learning • OpenCV</p>
+</div>
+
+<div class="project-content">
+<p>
+AI system that detects emotion from face and voice and automatically plays music based on mood.
+</p>
+</div>
+
+<div class="project-features">
+<span class="feature">Emotion Detection</span>
+<span class="feature">Auto Music Play</span>
+<span class="feature">Deep Learning</span>
+</div>
+
+<div class="project-actions">
+<a href="https://github.com/bigul222/EmoTune-AI" target="_blank" class="btn btn-secondary">Code</a>
+<a href="https://github.com/bigul222/EmoTune-AI" target="_blank" class="btn btn-primary">Demo</a>
+</div>
+
+</div>
+
+
+<!-- Medical Insurance Prediction -->
+<div class="project-card">
+
+<img src="assets/images/insurance.png" class="project-image">
+
+<div class="project-header">
+<h3>Medical Insurance Cost Prediction</h3>
+<p class="project-tech">Python • Machine Learning • Regression</p>
+</div>
+
+<div class="project-content">
+<p>
+Predicts medical insurance cost using machine learning based on user data.
+</p>
+</div>
+
+<div class="project-features">
+<span class="feature">ML Model</span>
+<span class="feature">Prediction</span>
+<span class="feature">Python</span>
+</div>
+
+<div class="project-actions">
+<a href="https://github.com/bigul222/medical-insurance-prediction" target="_blank" class="btn btn-secondary">Code</a>
+<a href="https://github.com/bigul222/medical-insurance-prediction" target="_blank" class="btn btn-primary">Demo</a>
+</div>
+
+</div>
+
+
+<!-- Handwriting Detection -->
+<div class="project-card">
+
+<img src="assets/images/handwriting.png" class="project-image">
+
+<div class="project-header">
+<h3>Handwriting Detection</h3>
+<p class="project-tech">Python • OpenCV • Deep Learning</p>
+</div>
+
+<div class="project-content">
+<p>
+Detects and recognizes handwritten text using computer vision.
+</p>
+</div>
+
+<div class="project-features">
+<span class="feature">OCR</span>
+<span class="feature">OpenCV</span>
+<span class="feature">AI</span>
+</div>
+
+<div class="project-actions">
+<a href="https://github.com/bigul222" target="_blank" class="btn btn-secondary">Code</a>
+<a href="https://github.com/bigul222" target="_blank" class="btn btn-primary">Demo</a>
+</div>
+
+</div>
+
+
+<!-- Spam Mail Detection -->
+<div class="project-card">
+
+<img src="assets/images/spam.png" class="project-image">
+
+<div class="project-header">
+<h3>Spam Mail Detection</h3>
+<p class="project-tech">Python • NLP • Machine Learning</p>
+</div>
+
+<div class="project-content">
+<p>
+Detects spam emails using machine learning and NLP techniques.
+</p>
+</div>
+
+<div class="project-features">
+<span class="feature">NLP</span>
+<span class="feature">Classification</span>
+<span class="feature">AI</span>
+</div>
+
+<div class="project-actions">
+<a href="https://github.com/bigul222/spam-mail-detection" target="_blank" class="btn btn-secondary">Code</a>
+<a href="https://github.com/bigul222/spam-mail-detection" target="_blank" class="btn btn-primary">Demo</a>
+</div>
+
+</div>
+
+
+<!-- ECommerce App (Advanced Java) -->
+<div class="project-card">
+
+<img src="assets/images/java.png" class="project-image">
+
+<div class="project-header">
+<h3>ECommerce App</h3>
+<p class="project-tech">Java • NetBeans • Advanced Java</p>
+</div>
+
+<div class="project-content">
+<p>
+Complete full stack E-Commerce application built using Java and NetBeans.
+</p>
+</div>
+
+<div class="project-features">
+<span class="feature">Full Stack</span>
+<span class="feature">Java</span>
+<span class="feature">Backend</span>
+</div>
+
+<div class="project-actions">
+<a href="https://github.com/bigul222/ECommerceApp" target="_blank" class="btn btn-secondary">Code</a>
+<a href="https://github.com/bigul222/ECommerceApp" target="_blank" class="btn btn-primary">Demo</a>
+</div>
+
+</div>
+
+
+<!-- ML Study Planner -->
+<div class="project-card">
+
+<img src="assets/images/studyplanner.png" class="project-image">
+
+<div class="project-header">
+<h3>ML Study Planner & Efficiency Tracker</h3>
+<p class="project-tech">Python • Machine Learning • Full Stack</p>
+</div>
+
+<div class="project-content">
+<p>
+AI-based planner that tracks student efficiency and improves productivity.
+</p>
+</div>
+
+<div class="project-features">
+<span class="feature">AI Planner</span>
+<span class="feature">Tracking</span>
+<span class="feature">ML</span>
+</div>
+
+<div class="project-actions">
+<a href="https://github.com/bigul222" target="_blank" class="btn btn-secondary">Code</a>
+<a href="https://github.com/bigul222" target="_blank" class="btn btn-primary">Demo</a>
+</div>
+
+</div>
+
+
+</div>
+</div>
+</section>
+
+        <!-- GitHub Stats Section -->
+        <section id="github" class="section github">
+            <div class="container">
+                <h2 class="section-title">GitHub Activity</h2>
+                <div class="github-grid">
+                    <div class="github-card" data-aos="fade-up">
+                        <div class="github-header">
+                            <i class="fab fa-github"></i>
+                            <h3>bigul222</h3>
+                        </div>
+                        <div class="github-stats">
+                            <div class="stat-item">
+                                <span class="stat-label">Public Repos</span>
+                                <span class="stat-value" id="repo-count">-</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Followers</span>
+                                <span class="stat-value" id="followers-count">-</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Contributions</span>
+                                <span class="stat-value" id="contributions-count">-</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="github-card github-chart" data-aos="fade-up">
+                        <h3>Top Languages</h3>
+                        <canvas id="github-languages" width="400" height="200"></canvas>
+                    </div>
+                    
+                    <div class="github-card github-activity" data-aos="fade-up">
+                        <h3>Recent Activity</h3>
+                        <div id="github-activity" class="activity-feed">
+                            <div class="activity-loading">Loading GitHub activity...</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="github-actions">
+                    <a href="https://github.com/bigul222" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-github"></i> View GitHub Profile
+                    </a>
+                    <a href="https://github.com/bigul222" target="_blank" class="btn btn-secondary">
+                        <i class="fas fa-code-branch"></i> View Repositories
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Currently Building Section -->
+        <section id="building" class="section building">
+            <div class="container">
+                <h2 class="section-title">Currently Building</h2>
+                <div class="building-grid">
+                    <div class="building-card" data-aos="zoom-in">
+                        <div class="building-icon">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <h3>Full Stack Python</h3>
+                        <p>Deepening my knowledge in Python web frameworks, database management, and API development to create robust full-stack applications.</p>
+                        <div class="building-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 60%"></div>
+                            </div>
+                            <span>60% Complete</span>
+                        </div>
+                    </div>
+                    
+                    <div class="building-card" data-aos="zoom-in">
+                        <div class="building-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>EmoTune AI Improvement</h3>
+                        <p>Enhancing the EmoTune AI system with better emotion detection accuracy and expanding the music recommendation algorithm.</p>
+                        <div class="building-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 75%"></div>
+                            </div>
+                            <span>75% Complete</span>
+                        </div>
+                    </div>
+                    
+                    <div class="building-card" data-aos="zoom-in">
+                        <div class="building-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>Deep Learning Optimization</h3>
+                        <p>Exploring advanced neural network architectures and optimization techniques to improve model performance and efficiency.</p>
+                        <div class="building-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 45%"></div>
+                            </div>
+                            <span>45% Complete</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Chatbot Section -->
+        <section id="chatbot" class="section chatbot">
+            <div class="container">
+                <h2 class="section-title">AI Assistant</h2>
+                <div class="chatbot-container">
+                    <div class="chatbot-header">
+                        <div class="chatbot-indicators">
+                            <span class="indicator online"></span>
+                            <span class="indicator">AI Assistant</span>
+                        </div>
+                        <div class="chatbot-actions">
+                            <button class="btn-clear" onclick="clearChat()">Clear Chat</button>
+                        </div>
+                    </div>
+                    <div id="chat-messages" class="chat-messages"></div>
+                    <div class="chat-input">
+                        <input type="text" id="user-input" placeholder="Ask me about Ayushman's skills, projects, or goals..." onkeypress="handleKeyPress(event)">
+                        <button onclick="sendMessage()" class="send-btn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-grid">
+                    <div class="contact-info" data-aos="fade-right">
+                        <h3>Let's Connect</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>ayushmanmohapatra72@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-instagram"></i>
+                            <a href="https://instagram.com/_.ayushs._" target="_blank">_.ayushs._</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <a href="https://github.com/bigul222" target="_blank">bigul222</a>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://instagram.com/_.ayushs._" target="_blank" class="social-btn">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://github.com/bigul222" target="_blank" class="social-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-form" data-aos="fade-left">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <span class="neon-text">AM</span>
+                        <p>AI Engineer & ML Developer</p>
+                    </div>
+                    <div class="footer-links">
+                        <a href="#hero">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                    <div class="footer-social">
+                        <a href="https://instagram.com/_.ayushs._" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://github.com/bigul222" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2024 Ayushman Mohapatra. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Project Modals -->
+    <div id="medical-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('medical-modal')">&times;</span>
+            <h2>Medical Insurance Cost Prediction</h2>
+            <p>Advanced machine learning model that predicts medical insurance costs based on various demographic and health factors. The system uses regression algorithms to provide accurate cost estimations for individuals and families.</p>
+            <div class="modal-tech">
+                <span>Python</span>
+                <span>Scikit-learn</span>
+                <span>Pandas</span>
+                <span>NumPy</span>
+            </div>
+            <div class="modal-features">
+                <h3>Key Features:</h3>
+                <ul>
+                    <li>Age-based cost prediction</li>
+                    <li>BMI impact analysis</li>
+                    <li>Smoker vs non-smoker cost comparison</li>
+                    <li>Regional cost variations</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Include Scripts -->
+    <script src="scripts/main.js"></script>
+    <script src="scripts/animations.js"></script>
+    <script src="scripts/audio.js"></script>
+    <script src="scripts/github.js"></script>
+</body>
+</html>
